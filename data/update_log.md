@@ -2,6 +2,15 @@
 
 What each automatic update changed on the map, newest first.
 
+## Data update 2026-12-03: 1 pins added, 2 changed, 0 removed
+
+- **liikenne**: +1 added, 1 changed, 0 removed
+  - + [Kaupintie – liikennesuunnitelma 11/2026](https://paatokset.hel.fi/fi/asia/hel-2025-014003/8a33cc2f-7686-43c8-88bb-a8ed4c729380)
+  - ~ [Jousimiehentie – liikennesuunnitelma 11/2026](https://paatokset.hel.fi/fi/asia/hel-2023-000412/72f12d1f-99ef-4e00-9384-bc2ce5bdd85e)
+- **asemakaava**: +0 added, 1 changed, 0 removed
+  - ~ [Itämerenkatu – asemakaava 11/2026](https://paatokset.hel.fi/fi/asia/hel-2022-004726/f09d3ccb-8609-4fd4-9662-3becea90765d)
+- 11 other pins moved a few metres to make room
+
 ## Data update 2026-11-27: map unchanged
 
 Not on the map:
