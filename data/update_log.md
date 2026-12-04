@@ -2,6 +2,11 @@
 
 What each automatic update changed on the map, newest first.
 
+## Data update 2026-12-04: map unchanged
+
+Not on the map:
+- 1 decisions checked, not shown on the map (an earlier or later stage of a case already on it, or not located)
+
 ## Data update 2026-12-03: 1 pins added, 2 changed, 0 removed
 
 - **liikenne**: +1 added, 1 changed, 0 removed
