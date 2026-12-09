@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-09",
  "source": "https://kerrokantasi.api.hel.fi/v1/hearing/",
  "records": [
   {
@@ -96,9 +96,9 @@
     "maisemasuunnittelu",
     "Liikennesuunnittelu",
     "asukasosallisuus",
+    "asuntorakentaminen",
     "Pitäjänmäki",
-    "osallistuminen",
-    "asuntorakentaminen"
+    "osallistuminen"
    ],
    "drawings": [
     [
@@ -8881,6 +8881,9 @@
    "month": 11,
    "decision_url": "https://kerrokantasi.hel.fi/bredbacka2026",
    "labels": [
+    "asuntorakentaminen",
+    "osallisuus",
+    "osallistuminen",
     "kaupunkisuunnittelu",
     "mellunkylä",
     "asemakaava"
@@ -8941,6 +8944,58 @@
    "lat": 60.2511943,
    "lon": 24.8438976,
    "geocode": "district"
+  },
+  {
+   "committee": "Kerro kantasi",
+   "dm": "kerrokantasi",
+   "asia_id": "kk-lKM5PiCIJo8a1eAjQTPvu07epJJywUGc",
+   "stage": "consultation",
+   "plan_type": "kerrokantasi",
+   "subtype": null,
+   "heading": "Kerro mielipiteesi Hermanninrannan rantapuiston suunnittelukilpailun ehdotuksista",
+   "title": "Kerro mielipiteesi Hermanninrannan rantapuiston suunnittelukilpailun ehdotuksista",
+   "summary": "Hermanninrannan biodiversiteettipuiston kansainvälinen suunnittelukilpailu on edennyt toiseen vaiheeseen. Kilpailun tavoitteena on löytää ratkaisu, jonka pohjalta voidaan jatkaa suoraan puiston toteutussuunnitteluun. Kalasataman ja Arabianrannan väliin sijoittuvasta Hermannin rantapuistosta suunnitellaan luonnon monimuotoisuutta vahvistavaa virkistysaluetta.",
+   "date": "08.12.2026",
+   "close_date": "10.01.2027",
+   "year": 2026,
+   "month": 12,
+   "decision_url": "https://kerrokantasi.hel.fi/hermanninrannan-rantapuisto",
+   "labels": [
+    "Kalasatama",
+    "maisemasuunnittelu"
+   ],
+   "drawings": [
+    [
+     "Kollaasi kilpailun toiseen vaiheeseen päässeistä töistä.",
+     "https://kerrokantasi.api.hel.fi/media/images/2026/12/katXOsXL.webp"
+    ],
+    [
+     "succession succession",
+     "https://kerrokantasi.api.hel.fi/media/images/2026/12/ty0FuPBL.webp"
+    ],
+    [
+     "Ajelehtivat",
+     "https://kerrokantasi.api.hel.fi/media/images/2026/12/PJUew2HW.webp"
+    ],
+    [
+     "2ITXVBN5",
+     "https://kerrokantasi.api.hel.fi/media/images/2026/12/3HjXKa0i.webp"
+    ],
+    [
+     "Four piers park",
+     "https://kerrokantasi.api.hel.fi/media/images/2026/12/PflatVeJ.webp"
+    ],
+    [
+     "Ajan aallot",
+     "https://kerrokantasi.api.hel.fi/media/images/2026/12/VRoGtpS3.webp"
+    ]
+   ],
+   "map_url": "https://kerrokantasi.api.hel.fi/media/images/2026/12/katXOsXL.webp",
+   "location": "Hermanninranta",
+   "lat": 60.199513,
+   "lon": 24.979995,
+   "geocode": "area",
+   "area_km": 0.0
   }
  ],
  "unlocated": [

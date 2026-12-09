@@ -2,6 +2,12 @@
 
 What each automatic update changed on the map, newest first.
 
+## Data update 2026-12-09: 1 pins added, 0 changed, 0 removed
+
+- **kerrokantasi**: +1 added, 0 changed, 0 removed
+  - + [Hermanninranta – kerro kantasi 12/2026](https://kerrokantasi.hel.fi/hermanninrannan-rantapuisto)
+- 7 other pins moved a few metres to make room
+
 ## Data update 2026-12-04: map unchanged
 
 Not on the map:
