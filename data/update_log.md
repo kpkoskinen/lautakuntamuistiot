@@ -2,6 +2,21 @@
 
 What each automatic update changed on the map, newest first.
 
+## Data update 2026-12-10: 6 pins added, 1 changed, 0 removed
+
+- **katu**: +1 added, 0 changed, 0 removed
+  - + [Laivasillankatu – katusuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2026-014485/6e1f05b4-7c41-c676-a117-a259d3c00007)
+- **liikenne**: +1 added, 1 changed, 0 removed
+  - + [Turunväylä – liikennesuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2024-001055/6e65e633-b93f-ce7c-b9da-a259d3900008)
+  - ~ [Jousimiehentie – liikennesuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2023-000412/76413fee-645b-ca28-87ef-a259d3800002)
+- **puisto**: +3 added, 0 changed, 0 removed
+  - + [Töölönlahdenpuisto – puistosuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2025-005545/059a69f9-0027-c064-8252-a259d3b00005)
+  - + [Makasiinipuisto – puistosuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2026-013059/6a0c1994-0714-ca01-b94a-a259d3b0000e)
+  - + [Trumpetin skeittipuisto – puistosuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2025-019883/cd369a16-43e2-4b9b-8573-80c744d214af)
+- **asemakaava**: +1 added, 0 changed, 0 removed
+  - + [Rakuunantie – asemakaava 12/2026](https://paatokset.hel.fi/fi/asia/hel-2024-008919/ed05d88b-ebaf-c342-bae7-a259d3a00009)
+- 9 other pins moved a few metres to make room
+
 ## Data update 2026-12-09: 1 pins added, 0 changed, 0 removed
 
 - **kerrokantasi**: +1 added, 0 changed, 0 removed

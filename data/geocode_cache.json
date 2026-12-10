@@ -6153,5 +6153,30 @@
   60.182284,
   25.0115823,
   "place"
+ ],
+ "Makasiininpuisto": [
+  null,
+  null,
+  "none"
+ ],
+ "Laivasillankatu": [
+  60.1630161,
+  24.9545112,
+  "street"
+ ],
+ "Turunväylä": [
+  60.2035926,
+  24.8563054,
+  "street"
+ ],
+ "Leikkipuisto Trumpetin": [
+  null,
+  null,
+  "none"
+ ],
+ "Trumpetin skeittipuisto": [
+  60.2373723,
+  24.8675892,
+  "place"
  ]
 }
