@@ -2,6 +2,11 @@
 
 What each automatic update changed on the map, newest first.
 
+## Data update 2026-12-11: map unchanged
+
+Not on the map:
+- 4 decisions checked, not shown on the map (an earlier or later stage of a case already on it, or not located)
+
 ## Data update 2026-12-10: 6 pins added, 1 changed, 0 removed
 
 - **katu**: +1 added, 0 changed, 0 removed
