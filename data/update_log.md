@@ -2,6 +2,20 @@
 
 What each automatic update changed on the map, newest first.
 
+## Data update 2026-12-12: 2 pins added, 5 changed, 0 removed
+
+- **katu**: +2 added, 1 changed, 0 removed
+  - + [Sompionpolku – katusuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2026-016358/4de47746-2e36-43a4-8396-bb115f1b9f2b)
+  - + [Tammitie – katusuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2026-013651/76e383a1-3292-483f-baf1-c5c9ee6e0d9b)
+  - ~ [Laivasillankatu – katusuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2026-014485/0a86813e-64d5-4931-9d6e-472c1eb77558)
+- **liikenne**: +0 added, 1 changed, 0 removed
+  - ~ [Turunväylä – liikennesuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2024-001055/60466710-980b-4c0f-92d4-2e77f8698a68)
+- **puisto**: +0 added, 3 changed, 0 removed
+  - ~ [Töölönlahdenpuisto – puistosuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2025-005545/98b40469-d231-420b-bb6b-b8d32bb1e196)
+  - ~ [Makasiinipuisto – puistosuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2026-013059/465e521a-7e7e-4d2d-ac4e-34a609294750)
+  - ~ [Trumpetin skeittipuisto – puistosuunnitelma 12/2026](https://paatokset.hel.fi/fi/asia/hel-2025-019883/e5a23ca3-f736-4a82-9bc8-aad2d69783a1)
+- 8 other pins moved a few metres to make room
+
 ## Data update 2026-12-11: map unchanged
 
 Not on the map:
